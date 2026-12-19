@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 577,
     "timeDay": 142,
-    "timeWeek": 455,
+    "timeWeek": 471,
     "timeMonth": 577,
     "timeYear": 577,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 1617,
     "timeDay": 1203,
-    "timeWeek": 1603,
+    "timeWeek": 1623,
     "timeMonth": 1617,
     "timeYear": 1617,
     "dailyMinutesDown": {}
@@ -40,21 +40,21 @@
     "url": "https://digitalssbd.com",
     "icon": "https://icons.duckduckgo.com/ip3/digitalssbd.com.ico",
     "slug": "digital-security-system",
-    "status": "down",
-    "uptime": "99.15%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.15%",
-    "uptimeYear": "99.15%",
-    "time": 5916,
-    "timeDay": 293,
-    "timeWeek": 5402,
-    "timeMonth": 5916,
-    "timeYear": 5916,
+    "status": "up",
+    "uptime": "98.29%",
+    "uptimeDay": "74.23%",
+    "uptimeWeek": "96.32%",
+    "uptimeMonth": "98.29%",
+    "uptimeYear": "98.29%",
+    "time": 5751,
+    "timeDay": 298,
+    "timeWeek": 4330,
+    "timeMonth": 5751,
+    "timeYear": 5751,
     "dailyMinutesDown": {
       "2026-11-20": 293,
       "2026-12-06": 55,
-      "2026-12-19": 5
+      "2026-12-19": 371
     }
   },
   {
@@ -62,21 +62,22 @@
     "url": "https://hinext.net",
     "icon": "https://icons.duckduckgo.com/ip3/hinext.net.ico",
     "slug": "hi-next-laser-cutting-machine-in-bangladesh",
-    "status": "down",
-    "uptime": "97.33%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.33%",
-    "uptimeYear": "97.33%",
-    "time": 2211,
-    "timeDay": 3389,
-    "timeWeek": 2511,
-    "timeMonth": 2211,
-    "timeYear": 2211,
+    "status": "up",
+    "uptime": "96.48%",
+    "uptimeDay": "74.57%",
+    "uptimeWeek": "96.37%",
+    "uptimeMonth": "96.48%",
+    "uptimeYear": "96.48%",
+    "time": 2198,
+    "timeDay": 2578,
+    "timeWeek": 2378,
+    "timeMonth": 2198,
+    "timeYear": 2198,
     "dailyMinutesDown": {
       "2026-12-03": 694,
       "2026-12-02": 360,
-      "2026-12-06": 50
+      "2026-12-06": 50,
+      "2026-12-19": 366
     }
   }
 ]
