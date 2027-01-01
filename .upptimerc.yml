@@ -5,12 +5,15 @@ repo: OnexusDev-Uptime # The name of this repository
 sites:
   - name: OnexusDev
     url: http://onexusdev.xyz
-  - name: Physio BD
+  - name: Al Manar Laser Physiotherapy Center
     url: https://physio.com.bd
+  - name: AMLPCHR
+    url: https://physio.com.bd/odhrm
   - name: Digital Security System
     url: https://digitalssbd.com
   - name: HI-NEXT | Laser Cutting Machine in Bangladesh
     url: https://hinext.net
+
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
